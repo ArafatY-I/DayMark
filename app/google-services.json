@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "584390485055",
+    "project_id": "daymark-c506e",
+    "storage_bucket": "daymark-c506e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584390485055:android:56a8749ec754467d61448a",
+        "android_client_info": {
+          "package_name": "com.example.daymark"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "584390485055-v5rc9q5lahp4t2285fl80lhibfsc2fn5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPJRQzowgxNVqPitoblqyFZdinLVhui-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "584390485055-v5rc9q5lahp4t2285fl80lhibfsc2fn5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
